@@ -1,0 +1,23 @@
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+.env.production
+
+# Vite
+*.local
+
+# Editor
+.vscode/
+.idea/
+
+# Cursor
+.cursor/
+.cursorignore
+.cursorules
